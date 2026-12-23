@@ -5,7 +5,7 @@ require "zeitwerk"
 loader = Zeitwerk::Loader.for_gem
 loader.setup
 
-module ElectricEye
+module ElasticSink
   class Error < StandardError; end
 
   def initialize_services!

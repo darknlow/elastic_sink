@@ -2,7 +2,7 @@
 
 ENV['KAFKA_TOPIC'] = "mongoer"
 
-require "mongoer"
+require "elastic_sink"
 require "factory_bot"
 require 'karafka/testing/rspec/helpers'
 require_relative "dummy/mongo_schema"

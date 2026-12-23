@@ -1,4 +1,4 @@
 # frozen_string_literal: true
 
-RSpec.describe Mongoer do
+RSpec.describe EsIndexer do
 end

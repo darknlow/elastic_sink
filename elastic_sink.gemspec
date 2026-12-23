@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 Gem::Specification.new do |spec|
-  spec.name          = "electric_eye"
+  spec.name          = "elastic_sink"
   spec.version       = "0.1"
   spec.authors       = ["Nikos"]
   spec.email         = ["nikos@heathen-natives.gr"]
